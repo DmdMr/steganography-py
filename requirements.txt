@@ -1,0 +1,3 @@
+meson==1.12.1
+ndiff==7.992
+setuptools==84.0.0

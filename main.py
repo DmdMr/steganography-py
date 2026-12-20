@@ -164,7 +164,7 @@ def show_hex_dump(file_path: str, number_of_bytes: int = 64) -> None:
 
 def main():
     print("=" * 55)
-    print("МИНИ-ПРОЕКТ: СТЕГАНОГРАФИЯ ТЕКСТА В ИЗОБРАЖЕНИИ")
+    print("ПРОЕКТ: СТЕГАНОГРАФИЯ ТЕКСТА В ИЗОБРАЖЕНИИ")
     print("=" * 55)
 
     while True:
